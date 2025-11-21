@@ -1,0 +1,24 @@
+.pill {
+    display: flex;
+    width: fit-content;
+    align-items: center;
+    gap: 5px;
+    color: var(--text-color);
+    border-radius: 2em;
+    background-color: var(--shadow-color);
+    padding: 0.25em 0.5em;
+}
+
+.pill .label {
+    font-size: 0.85em;
+    line-height: 0.85em;
+    font-weight: 600;
+    color: var(--primary-color);
+}
+
+.pill .status-indicator {
+    width: 0.5em;
+    height: 0.5em;
+    border-radius: 50%;
+    background-color: var(--primary-color);
+}

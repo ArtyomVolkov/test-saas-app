@@ -1,0 +1,35 @@
+.switch {
+    display: flex;
+    align-items: center;
+    position: relative;
+    width: 40px;
+    height: 20px;
+    border-radius: 10px;
+    background-color: #dde2e0;
+    cursor: pointer;
+    transition: background-color 0.25s;
+}
+
+.switch .circle {
+    width: 16px;
+    height: 16px;
+    border-radius: 50%;
+    background-color: white;
+    position: absolute;
+    top: 2px;
+    left: 2px;
+    transition: left 0.25s;
+}
+
+.switch.checked {
+    background-color: var(--primary-color);
+}
+
+.switch.checked .circle {
+    left: 22px;
+}
+
+switch.disabled {
+    opacity: 0.6;
+    pointer-events: none;
+}

@@ -1,0 +1,46 @@
+.navbar {
+  display: flex;
+  flex-direction: column;
+  background-color: var(--shadow-color);
+  width: 230px;
+  border-right: 1px solid var(--border-color);
+}
+
+.nav-items {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  list-style: none;
+  gap: 6px;
+  padding: 16px;
+  margin: 0;
+  flex: 1;
+}
+
+.nav-item {
+    font-size: 16px;
+    font-weight: 600;
+    padding: 10px 12px;
+    border-radius: 18px;
+    width: 100%;
+    transition: all 0.25s;
+}
+
+.nav-item:hover {
+    opacity: 0.6;
+    cursor: pointer;
+}
+
+.nav-item:active {
+    opacity: 0.2;
+}
+
+.nav-item.active {
+    background-color: var(--primary-color);
+    color: white;
+}
+
+.nav-item.active:hover {
+    cursor: default;
+    opacity: 1;
+}

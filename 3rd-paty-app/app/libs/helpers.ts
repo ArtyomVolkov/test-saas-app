@@ -1,0 +1,1 @@
+export const mergeClassNames = (classNames: Array<string | boolean |undefined> = []) => classNames.filter((item) => item).join(' ');

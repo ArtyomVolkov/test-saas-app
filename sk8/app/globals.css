@@ -1,0 +1,23 @@
+@import "tailwindcss";
+
+:root {
+  --background: #dff8ed;
+  --text-color: #1f2937;
+  --primary-color: #1cae52;
+  --shadow-color: #e4f8f3;
+  --table-row-odd: #ffffff;
+  --table-row-even: #f6fffa;
+  --border-color: #dffaed;
+  --box-shadow-color: #d3f3df;
+  --background-color: linear-gradient(135deg, #ffffff 0%, #edfef6 100%);
+}
+
+body {
+  background: var(--background);
+  color: var(--text-color);
+  font-family: Arial, Helvetica, sans-serif;
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  background: var(--background-color);
+}

@@ -1,0 +1,90 @@
+.tenant-table {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 12px;
+  background-color: white;
+  border-radius: 20px;
+  border: 1px solid var(--border-color);
+  box-shadow: 0 4px 6px var(--box-shadow-color);
+  overflow: hidden;
+}
+
+.tenant-table .header {
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+  align-items: center;
+  text-align: left;
+  font-weight: bold;
+  padding: 8px 0;
+  border-bottom: 1px dashed var(--border-color);
+}
+
+.table-data {
+  display: flex;
+  flex-direction: column;
+  border: 1px solid var(--border-color);
+  border-radius: 16px;
+  overflow: hidden;
+}
+
+.table-data .headline {
+  background-color: var(--shadow-color);
+  color: var(--primary-color);
+}
+
+.table-data .content {
+  color: var(--text-color);
+}
+
+.table-data .headline .row {
+  display: grid;
+  font-weight: bold;
+  text-transform: uppercase;
+}
+
+.table-data .headline .row,
+.table-data .content .row {
+  display: grid;
+  gap: 8px;
+  padding: 8px;
+  grid-auto-flow: column;
+  align-items: center;
+  justify-content: start;
+}
+
+.table-data .content {
+  overflow: auto;
+  max-height: 450px;
+}
+
+.table-data .content::-webkit-scrollbar {
+  background-color: #fff;
+  width: 4px;
+}
+
+.table-data .content::-webkit-scrollbar-track {
+  background-color: #fff;
+}
+
+.table-data .content::-webkit-scrollbar-thumb {
+  background-color: var(--text-color);
+  border-radius: 2px;
+  border: 1px solid #fff;
+}
+
+.table-data .content .row:nth-child(even) {
+  background-color: var(--table-row-even);
+}
+
+.table-data .content .row:nth-child(odd) {
+  background-color: var(--table-row-odd);
+}
+
+.table-data .cell {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
